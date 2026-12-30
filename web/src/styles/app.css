@@ -54,7 +54,7 @@
   height: 15px;
   flex: 0 0 auto;
   margin: 0 3px;
-  background: var(--edge);
+  background: var(--surface-1);
 }
 
 /* Code-entry fields: SQL and encoded-string input is code, so the carved
@@ -273,7 +273,7 @@ textarea.is-code, .field .is-code { font: 500 12px/1.6 var(--mono); tab-size: 2;
 .drawer-body { min-height: 0; flex: 1 1 auto; padding: 12px; overflow: auto; display: flex; flex-direction: column; gap: 14px; }
 
 /* Preset list: the stacked segmented recipe at instrument density. */
-.preset-list > * { min-height: 0; padding: 8px 10px; flex-direction: column; align-items: stretch; gap: 3px; }
+.preset-list > * { min-height: 0; padding: 8px 10px; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 3px; }
 .preset-list small { line-height: 1.45; overflow-wrap: anywhere; }
 
 /* ── The SQL reference ──────────────────────────────────────────────────── */

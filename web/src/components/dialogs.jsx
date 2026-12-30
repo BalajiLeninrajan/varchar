@@ -215,7 +215,7 @@ export function ReferenceDrawer({ open, onClose, onUse }) {
             {section.items?.length ? (
               <ul class="cn-list-none cn-cluster cn-gap-4">
                 {section.items.map((item) => (
-                  <li key={item} class="cn-edge-dashed cn-r-pill cn-meta cn-px-8 cn-mt-0">
+                  <li key={item} class="chip cn-mt-0">
                     {item}
                   </li>
                 ))}
